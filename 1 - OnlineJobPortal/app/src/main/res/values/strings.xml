@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">OnlineJobPortal</string>
+    <string name="online_job_portal">ONLINE JOB PORTAL</string>
+    <string name="job_seeker_registration">Job Seeker Registration</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="email_id_hint">Email ID</string>
+    <string name="mobile_number_hint">Mobile Number</string>
+    <string name="educational_qualification">Educational Qualification</string>
+    <string name="technical_skills_hint">Technical Skills (Java, Python, SQL)</string>
+    <string name="experience_level">Experience Level</string>
+    <string name="submit_application">SUBMIT APPLICATION</string>
+    <string name="application_details_title">Application Summary</string>
+    <string name="print_application">Print / Save PDF</string>
+    <string name="clear_form">Clear Form</string>
+    <string name="print_job_name">Job Application - %1$s</string>
+</resources>
